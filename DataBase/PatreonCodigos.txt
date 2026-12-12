@@ -6,6 +6,7 @@
 40ef1e55, Patreon Guest
 564b08ac, Patreon Guest
 6c295285, Patreon Soberano
+8a2d6006, Patreon Imperial
 8b887b0a, Patreon Guest
 97a97e63, Patreon Soberano
 9af8829e, Patreon Soberano
