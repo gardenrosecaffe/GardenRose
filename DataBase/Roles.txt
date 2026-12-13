@@ -3,27 +3,27 @@ KYO, Patreon Imperial
 # --- Elenco ---
 4hri_, Asistente
 Varetti, Asistente
-Solstici_, VIP
-Danny_Naweon優, VIP
-Aikarey_, VIP
-S a d a k o, VIP
+Solstici_, Asistente
+Danny_Naweon優, Asistente
+Aikarey_, Staff
+S a d a k o, Staff
 ༺Sanshy༻, Staff
-༒VampxVT༒, VIP
+༒VampxVT༒, Staff
 Axo ༒, Staff
 -_Ryujin_-, Staff
 Zafirah_, Staff
 B I T E ඞ, Staff
-๑༒ ＫｕｒｕＫｕ ༒໒, VIP
+๑༒ ＫｕｒｕＫｕ ༒໒, Staff
 Ｄｒａｋｅ愛, Staff
-ˏˋ Calix ˎˊ˗, VIP
-anushka_lu, VIP
+ˏˋ Calix ˎˊ˗, Staff
+anushka_lu, Staff
 Kiki Cowie, Staff
 ˙· ˚Nashira˙· ˚, Staff
--༺Ƒreya༻-, VIP
+-༺Ƒreya༻-, Staff
 PORYH~, Staff
-༻˚｡ B A U ｡˚༺, VIP
-༻˚｡ B O S O ｡˚༺, VIP
-Hotar_u, VIP
+༻˚｡ B A U ｡˚༺, Staff
+༻˚｡ B O S O ｡˚༺, Staff
+Hotar_u, Staff
 Marache, Guardia
 ᴘᴇʀxsᴀɴ, Guardia
 YumiYuii, Host
@@ -31,4 +31,4 @@ YumiYuii, Host
 Tonny Savannah, OWNER
 Bambiツ, OWNER
 B4NSHHEE, OWNER
-Mıru, VIP
+Mıru, Staff
