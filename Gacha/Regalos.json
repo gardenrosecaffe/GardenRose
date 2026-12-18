@@ -1,10 +1,16 @@
 {
-  "_nota": "Regalos de Pétalos: cada id se acredita una sola vez por persona (u = nombre de VRChat, sin importar espacios ni mayúsculas). No reutilizar ids.",
+  "_nota": "Regalos de Pétalos: cada id se acredita una sola vez por persona (u = nombre de VRChat EXACTO, con sus mayúsculas, espacios y símbolos: copiarlo de DataBase/Roles.txt o del perfil; si no coincide letra por letra, no se acredita). u = \"*\" = para TODOS (desde la subida del mapa del 2026-12-18; los mapas viejos lo ignoran). \"hasta\": \"aaaa-mm-dd\" opcional = último día (hora de Uruguay) para cobrarlo. Se vuelve a leer cada 10 minutos: un regalo nuevo llega también a quien ya está en el mapa. Al subir la temporada del gacha, vaciar la lista (si no, los regalos que sigan aquí se vuelven a pagar). No reutilizar ids.",
   "regalos": [
     {
       "id": "yumi-2026-11-21-60",
       "u": "YumiYuii",
       "p": 60
+    },
+    {
+      "id": "todos-2026-12-18-30",
+      "u": "*",
+      "p": 30,
+      "hasta": "2027-01-03"
     }
   ]
 }
