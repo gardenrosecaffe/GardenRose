@@ -16,6 +16,7 @@ b02e0d2b, Patreon Noble
 b1cba596, Patreon Imperial
 c295b5a8, Patreon Noble
 c2ada757, Patreon Soberano
+c8105fe4, Patreon Imperial
 db31aa9f, Patreon Guest
 dffac9c0, Patreon Noble
 e414b6d3, Patreon Imperial
