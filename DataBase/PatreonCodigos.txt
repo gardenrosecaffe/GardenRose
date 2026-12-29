@@ -1,10 +1,8 @@
 # Contraseñas Patreon sin usar: huella, rango. Kaworu lo actualiza solo: no editar a mano.
-03d7f9eb, Patreon Guest
 03e9b2ec, Patreon Imperial
 18b1b5a2, Patreon Guest
 3f5e70d6, Patreon Soberano
 40ef1e55, Patreon Guest
-6c295285, Patreon Soberano
 6f141016, Patreon Guest
 8a2d6006, Patreon Imperial
 8b887b0a, Patreon Guest
